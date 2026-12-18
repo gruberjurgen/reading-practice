@@ -1,5 +1,5 @@
 /* Reading Practice – Service Worker (offline support). © 2026 Jürgen Gruber */
-const VERSION = "2026-12-18.1851";
+const VERSION = "2026-12-18.1915";
 const CACHE = "reading-practice-" + VERSION;
 const FILES = ["./", "./index.html", "./manifest.webmanifest",
   "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png",

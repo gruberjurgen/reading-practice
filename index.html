@@ -98,6 +98,10 @@ mark{background:#fff176;padding:0 1px;border-radius:3px}
 .section h4{margin:0 0 12px;font-size:17px}
 .item{display:flex;gap:10px;align-items:flex-start;padding:10px 8px;border-radius:10px;margin:0 -8px}
 .item + .item{border-top:1px solid #f0ebe0}
+.item.missing{background:rgba(245,158,11,.16);box-shadow:inset 4px 0 0 #f59e0b}
+#check.locked{opacity:.6}
+.checkhint{font-size:.9em;margin-top:6px;opacity:.85}
+@media print{.item.missing{background:none;box-shadow:none}.checkhint{display:none}}
 .qn{flex:0 0 28px;height:28px;border-radius:50%;background:#1f2a37;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;margin-top:2px}
 .qbody{flex:1;min-width:0}
 .qtext{margin-bottom:6px}
@@ -295,7 +299,7 @@ footer.copy{text-align:center;color:var(--muted);font-size:13px;padding:6px 18px
   <div class="who hidden" id="who"></div>
 </header>
 <div id="app"><main id="main"></main>
-<footer class="copy">Reading Practice · © 2026 Jürgen Gruber · Alle Rechte vorbehalten · Version 2026-12-18.1851</footer></div>
+<footer class="copy">Reading Practice · © 2026 Jürgen Gruber · Alle Rechte vorbehalten · Version 2026-12-18.1915</footer></div>
 <div id="print"></div>
 
 <script>
@@ -848,7 +852,7 @@ const G2_EXERCISES = [
   ]},
   {type:"gap", instr:"Complete the sentences with 1–4 words.", max:4, items:[
     {q:"Leo put ___ in the bowl instead of sugar.", keys:[["salt"]], show:"salt"},
-    {q:"After her first bite, Mum drank ___.", keys:[["water"]], show:"a whole glass of water"},
+    {q:"After her first bite, Mum drank ___.", keys:[["water"]], show:"(a glass of) water"},
     {q:"In the end, the family went to ___ in their street.", keys:[["cafe"]], show:"the café"}
   ]}
  ]
@@ -1025,7 +1029,7 @@ const G2_EXERCISES = [
     {q:"What did Jonas drop?", keys:[["torch"]], show:"his torch"}
   ]},
   {type:"gap", instr:"Complete the sentences with 2–5 words.", max:6, items:[
-    {q:"Water was falling into the Egypt room because ___.", keys:[["hole"]], show:"there was a hole in the roof"},
+    {q:"Water was falling into the Egypt room because ___.", keys:[["hole"]], show:"a hole in the roof"},
     {q:"Mr Grey was putting buckets under the hole to ___.", keys:[["dry"]], show:"keep the old things dry"},
     {q:"Mr Grey gave Clara and Jonas ___ because they were brave.", keys:[["badge"]], show:"a museum badge"}
   ]}
@@ -1440,7 +1444,7 @@ const G3_EXERCISES = [
   "When people think of film stars from the 1940s, they often remember beautiful faces and glamorous dresses. But one of the most famous actresses of that time was also one of the cleverest inventors of her generation.",
   "Hedy Lamarr was born as Hedwig Kiesler in Vienna in 1914. As a child, she was more interested in machines than in dolls. Her father often walked with her through the city and explained how trams and printing machines worked. At sixteen she started acting, and a few years later she went to Hollywood. There, she became one of the biggest stars of her time.",
   "But Hedy found acting less interesting than science. In the evenings, while other stars were going to parties, she was sitting at home working on her inventions. During the Second World War, she had an idea together with the composer George Antheil: a system that changed radio signals very quickly between different frequencies, so the enemy couldn’t stop or listen to them. They got a patent for it in 1942.",
-  "Sadly, the US navy didn’t take the idea seriously – people thought a film star couldn’t be as clever as an engineer. Many years later, however, the same idea was used in technology that is still important today, for example in systems similar to Wi-Fi and Bluetooth.",
+  "Sadly, the US navy didn’t use the idea – and some people thought a film star couldn’t be as clever as an engineer. Many years later, however, a similar idea was used in technology that is still important today, for example in Bluetooth and some kinds of Wi-Fi.",
   "Hedy Lamarr died in 2000. Only a few years before her death, her work as an inventor was finally recognised with an award. Today, many people say she was much more than a pretty face – she was a genius."
  ],
  sections:[
@@ -1455,8 +1459,8 @@ const G3_EXERCISES = [
     {q:"Hedy and George Antheil got a ___ for their idea in 1942.", keys:[["patent"]], show:"patent"}
   ]},
   {type:"circle", instr:"Circle the correct option.", items:[
-    {q:"The US navy {loved|didn’t take seriously} Hedy’s idea.", a:1},
-    {q:"People thought a film star couldn’t be as {clever|famous} as an engineer.", a:0},
+    {q:"The US navy {used|didn’t use} Hedy’s idea.", a:1},
+    {q:"Some people thought a film star couldn’t be as {clever|famous} as an engineer.", a:0},
     {q:"Hedy’s work as an inventor was recognised {before|after} she died in 2000.", a:0}
   ]}
  ]
@@ -1691,7 +1695,7 @@ const G3_EXERCISES = [
   "For over a hundred years, Mount St Helens in Washington State, USA, was a quiet, snow-covered mountain. It was visited by thousands of hikers and campers every year, and its beautiful lake was surrounded by forests. Nobody expected that it would soon become the most famous volcano in America.",
   "In March 1980, small earthquakes were recorded under the mountain. Soon after, scientists noticed that the north side of the volcano was growing – it was being pushed out by hot rock inside. The area was closed, and people who lived nearby were told to leave their homes.",
   "On the morning of 18 May 1980, a strong earthquake shook the mountain. The whole north side of the volcano collapsed in the biggest landslide that has ever been recorded. Seconds later, the volcano exploded sideways. Hot gas, ash and rock were thrown out at enormous speed. Forests over 600 square kilometres were destroyed, and trees were knocked down like matches. A huge cloud of ash rose more than 20 kilometres into the sky. In some towns hundreds of kilometres away, it was so dark at lunchtime that street lights had to be switched on.",
-  "57 people were killed, among them a scientist who was watching the volcano from a camp nearby. Because the area had been closed, however, many more lives were saved. After the eruption, the mountain was about 400 metres lower than before.",
+  "57 people were killed, among them a scientist who was watching the volcano from an observation post about 10 kilometres away. Because the area had been closed, however, many more lives were saved. After the eruption, the mountain was about 400 metres lower than before.",
   "Today, the area around Mount St Helens is protected as a national monument. Scientists have been surprised by how quickly nature has recovered: plants have grown back, and animals like elk and birds have returned. The volcano is still active, and it is watched carefully every day."
  ],
  sections:[
@@ -1747,8 +1751,8 @@ const G3_EXERCISES = [
  vocab:"peace – Frieden; novel – Roman; secretary – Sekretär/in; weapon – Waffe; translate – übersetzen; coin – Münze",
  text:[
   "If you live in Austria, you have probably held her picture in your hand without knowing it: Bertha von Suttner can be seen on the Austrian two-euro coin. But who was she?",
-  "Bertha was born in Prague in 1843 into a rich noble family. As a young woman, she was taught several languages and music, but her family had lost a lot of money, so she had to work. In 1873 she was employed as a governess* by the von Suttner family in Vienna, where she fell in love with Arthur, the youngest son. His parents didn’t accept the relationship, so Bertha had to leave.",
-  "For a short time in 1876, she worked in Paris as a secretary for Alfred Nobel – the Swedish inventor of dynamite. Although she was only there for a few weeks, they stayed friends and wrote letters to each other for the rest of their lives. Then she returned to Vienna and married Arthur secretly. The couple lived in the Caucasus (in today’s Georgia) for nine years, where they earned money by writing and teaching.",
+  "Bertha was born in Prague in 1843 into a noble family. As a young woman, she was taught several languages and music, but her family had lost a lot of money, so she had to work. In 1873 she was employed as a governess* by the von Suttner family in Vienna, where she fell in love with Arthur, the youngest son. His parents didn’t accept the relationship, so Bertha had to leave.",
+  "For a short time in 1876, she worked in Paris as a secretary for Alfred Nobel – the Swedish inventor of dynamite. Although she was only there for a short time, they stayed friends and wrote letters to each other for the rest of their lives. Then she returned to Vienna and married Arthur secretly. The couple lived in the Caucasus (in today’s Georgia) for nine years, where they earned money by writing and teaching.",
   "Bertha had seen how much suffering wars caused. In 1889 her most famous novel, ‘Lay Down Your Arms!’, was published. It tells the story of a woman whose life is destroyed by war. The book was translated into many languages and became a bestseller. Bertha travelled across Europe and America, gave speeches and founded peace organisations.",
   "Many people believe that Alfred Nobel was influenced by her when he decided to create a prize for peace. In 1905, Bertha von Suttner became the first woman to be awarded the Nobel Peace Prize. She died in 1914, just a few weeks before the First World War began – the war she had always warned people about."
  ],
@@ -1759,7 +1763,7 @@ const G3_EXERCISES = [
     {q:"Arthur’s parents were happy about the relationship.", a:false}
   ]},
   {type:"circle", instr:"Circle the correct option.", items:[
-    {q:"Bertha worked for Alfred Nobel for {a few weeks|many years}.", a:0},
+    {q:"Bertha worked for Alfred Nobel for {a short time|many years}.", a:0},
     {q:"Bertha and Arthur lived in the Caucasus for {nine|nineteen} years.", a:0},
     {q:"‘Lay Down Your Arms!’ is a {novel|newspaper}.", a:0}
   ]},
@@ -1937,13 +1941,13 @@ const G4_EXERCISES = [
 {
  id:"2-1", level:2, title:"The world’s first underground",
  kind:"text", intro:"Read the article.",
- vocab:"steam train – Dampfzug; smoke – Rauch; air raid – Luftangriff; shelter – Schutzraum; platform – Bahnsteig",
+ vocab:"steam train – Dampfzug; smoke – Rauch; air raid – Luftangriff; shelter – Schutzraum; platform – Bahnsteig; first-aid post – Erste-Hilfe-Station; draughtsman – technische/r Zeichner/in",
  text:[
   "Every day, millions of people in London travel on the Underground, which Londoners simply call ‘the Tube’. But not many of them know that they are using the oldest underground railway in the world.",
-  "In the middle of the 19th century, London’s streets were completely full. Horses, carts and people were stuck in traffic for hours. So an engineer named Charles Pearson came up with an idea which many people thought was crazy: trains that ran under the ground. In 1863, the first line was opened between Paddington and Farringdon. On the first day, around 38,000 passengers used it.",
+  "In the middle of the 19th century, London’s streets were completely full. Horses, carts and people were stuck in traffic for hours. So a lawyer named Charles Pearson came up with an idea which many people thought was crazy: trains that ran under the ground. In 1863, the first line was opened between Paddington and Farringdon. On the first day, around 38,000 passengers used it.",
   "The first trains were pulled by steam engines, so the tunnels were full of smoke. Passengers often arrived at their destination with black faces! Later, in 1890, the first electric trains were introduced, which made travelling much more pleasant. The deep, round tunnels that were built for these new lines are the reason why the Underground got its nickname ‘the Tube’.",
-  "During the Second World War, when London was bombed, many Tube stations were used as air-raid shelters. Thousands of people slept on the platforms every night. Some stations even had libraries and small hospitals.",
-  "Today, the network has 11 lines and more than 270 stations, and it carries several million passengers on a normal working day. Every line has its own colour on the famous Tube map, which was designed in 1931 by Harry Beck, an engineer who drew it like an electrical circuit rather than a real map. And if you listen carefully at some stations, you will hear a voice that has become part of London life: “Mind the gap!”"
+  "During the Second World War, when London was bombed, many Tube stations were used as air-raid shelters. Thousands of people slept on the platforms every night. Some stations even had libraries and first-aid posts.",
+  "Today, the network has 11 lines and more than 270 stations, and it carries several million passengers on a normal working day. Every line has its own colour on the famous Tube map, which was designed in 1931 by Harry Beck. He had worked as a draughtsman, drawing electrical circuits for the Underground – so he drew the map like an electrical circuit rather than a real map. And if you listen carefully at some stations, you will hear a voice that has become part of London life: “Mind the gap!”"
  ],
  sections:[
   {type:"tf", instr:"Choose T (True) or F (False).", items:[
@@ -2198,7 +2202,7 @@ const G4_EXERCISES = [
   "About 400 kilometres above our heads, a giant laboratory is flying around the Earth at around 28,000 kilometres per hour. The International Space Station (ISS) is so fast that it orbits our planet about 16 times a day – which means the astronauts on board see around 16 sunrises and 16 sunsets every 24 hours! Since the year 2000, people have been living on the station without a break.",
   "But what is everyday life like when you are weightless? Simple things become complicated. Astronauts can’t just lie down in a bed, because they would float around the station while they were asleep. Instead, they sleep in small cabins, in sleeping bags that are attached to the wall. Many astronauts say that it takes a few nights to get used to sleeping without a pillow under their head.",
   "Eating is another challenge. Crumbs and drops of liquid would float away and could damage the equipment, so bread is rarely eaten – tortillas are used instead. Drinks come in special bags with straws. Because the sense of taste becomes weaker in space, many astronauts like their food much spicier than they do on Earth.",
-  "Water is so precious that almost all of it is recycled – including the astronauts’ sweat and urine! It is cleaned by a special system and turned back into drinking water. “Yesterday’s coffee becomes tomorrow’s coffee,” as one astronaut joked.",
+  "Water is so precious that almost all of it is recycled – including the astronauts’ sweat and urine! It is cleaned by a special system and turned back into drinking water. “Yesterday’s coffee becomes tomorrow’s coffee,” as astronauts like to joke.",
   "Perhaps the most important part of the day is exercise. Without gravity, muscles and bones become weaker very quickly. That’s why astronauts have to exercise for about two hours every day, using a treadmill they are strapped to and special machines for strength training. Even so, many of them find it hard to walk properly when they return to Earth after six months.",
   "Despite all the difficulties, almost all astronauts say the same thing: the view of the Earth from space is the most beautiful thing they have ever seen."
  ],
@@ -2257,8 +2261,8 @@ const G4_EXERCISES = [
   "Today, if you get a bad infection, a doctor can give you antibiotics, and in a few days you feel better. But only a hundred years ago, a small cut or a sore throat could kill you. The medicine that changed this was discovered by accident – thanks to an untidy scientist.",
   "Alexander Fleming was a Scottish scientist who worked in a laboratory at a hospital in London. He was known as a brilliant researcher, but also as someone who didn’t always keep his workplace clean. In the summer of 1928, he went on holiday for a few weeks. Before he left, he had been growing bacteria in small glass dishes – and he forgot to put some of them away.",
   "When he came back in September, he noticed that a blue-green mould had grown in one of the dishes. Most scientists would simply have thrown it away. But Fleming looked more closely and saw something strange: all around the mould, the bacteria had been killed. The mould was producing a substance that destroyed them. Fleming called it ‘penicillin’.",
-  "However, Fleming had problems producing enough penicillin, and for more than ten years it wasn’t used to treat patients. It was only at the beginning of the 1940s that two other scientists at Oxford University, Howard Florey and Ernst Chain, found a way to make larger amounts of it. During the Second World War, penicillin was mass-produced for the first time, and the lives of many wounded soldiers were saved.",
-  "In 1945, Fleming, Florey and Chain were awarded the Nobel Prize in Medicine. Since then, antibiotics have saved millions of lives. But Fleming had already warned that bacteria could become resistant if antibiotics were used too often or incorrectly. Today, this is one of the biggest problems in medicine – which is why doctors say you should only take antibiotics when you really need them, and always finish the whole packet."
+  "However, Fleming had problems producing enough penicillin, and for more than ten years it was hardly ever used to treat patients. It was only at the beginning of the 1940s that two other scientists at Oxford University, Howard Florey and Ernst Chain, found a way to make larger amounts of it. During the Second World War, penicillin was mass-produced for the first time, and the lives of many wounded soldiers were saved.",
+  "In 1945, Fleming, Florey and Chain were awarded the Nobel Prize in Medicine. Since then, antibiotics have saved millions of lives. But Fleming had already warned that bacteria could become resistant if antibiotics were used too often or incorrectly. Today, this is one of the biggest problems in medicine – which is why doctors say you should only take antibiotics when you really need them, and always take them exactly as the doctor tells you."
  ],
  sections:[
   {type:"tf", instr:"Choose T (True) or F (False).", items:[
@@ -2286,7 +2290,7 @@ const G4_EXERCISES = [
   "In 2011, a 16-year-old Dutch boy called Boyan Slat went diving during a holiday in Greece. He was hoping to see colourful fish, but what he saw shocked him: there were more plastic bags in the water than fish. He wondered why nobody was cleaning up the oceans. The answer he was given was always the same: it’s impossible.",
   "Boyan didn’t accept that. For a school project, he started to research how plastic moves in the sea. He learned that ocean currents carry plastic to five huge areas where it collects, the largest of which lies in the Pacific Ocean between Hawaii and California. Scientists call it the Great Pacific Garbage Patch.",
   "Boyan had an idea: instead of sending boats out to chase the plastic, why not let the currents bring the plastic to you? A long, floating barrier could collect it while fish swam safely underneath. In 2012, he presented his idea in a talk which was later watched online by millions of people. A year later, at just 18, he left university and founded an organisation called The Ocean Cleanup.",
-  "The path was not easy. The first system, which was tested in the Pacific in 2018, broke after a few months, and many critics said the project was a waste of money. Some scientists argued that it would be better to stop plastic before it reached the sea. Boyan listened. His team improved the design again and again, and they also started building machines that catch plastic in rivers – because most ocean plastic comes from rivers in the first place.",
+  "The path was not easy. The first system, which was tested in the Pacific in 2018, broke after a few months, and many critics said the project was a waste of money. Some scientists argued that it would be better to stop plastic before it reached the sea. Boyan listened. His team improved the design again and again, and they also started building machines that catch plastic in rivers – because a lot of ocean plastic comes from rivers in the first place.",
   "Today, The Ocean Cleanup has removed many tonnes of plastic from the ocean and from rivers around the world. Whether the oceans can ever be completely cleaned remains uncertain. But Boyan’s story shows something important: sometimes the people who change the world are the ones who are told that something cannot be done – and try anyway."
  ],
  sections:[
@@ -2305,7 +2309,7 @@ const G4_EXERCISES = [
   {type:"open", instr:"Answer the questions with 2–8 words.", max:10, items:[
     {q:"How does Boyan’s barrier collect the plastic?", keys:[["currents"],["current"]], show:"The currents bring the plastic to it."},
     {q:"What did some critics say about the project?", keys:[["waste"],["money"],["stop plastic"]], show:"It was a waste of money."},
-    {q:"Why does the team also catch plastic in rivers?", keys:[["rivers"],["river"]], show:"Most ocean plastic comes from rivers."}
+    {q:"Why does the team also catch plastic in rivers?", keys:[["rivers"],["river"]], show:"A lot of ocean plastic comes from rivers."}
   ]}
  ]
 }
@@ -2360,7 +2364,7 @@ const NUM = {zero:0,one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,nine
 function norm(s){
   s = String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")
     .replace(/[’‘`´]/g,"'").replace(/'/g,"")
-    .replace(/[^a-z0-9äöüß€\s]/g," ")
+    .replace(/[^a-z0-9äöüß€\s]/g," ").replace(/€/g," € ")
     .replace(/\s+/g," ").trim();
   if(!s) return "";
   return s.split(" ").map(w=> (w in NUM)? String(NUM[w]) : w).join(" ");
@@ -2767,7 +2771,7 @@ function renderItem(sec,si,it,ii,n){
       body=`<div class="qtext">${esc(it.q)}</div><input class="openin" data-k="${k}" value="${esc(a||"")}" autocomplete="off" spellcheck="false" placeholder="Deine Antwort …" ${dis}>`;
       break;
   }
-  return `<div class="item ${cls}"><div class="qn">${n}</div><div class="qbody">${body}${fbHtml(si,ii,sec,it)}</div></div>`;
+  return `<div class="item ${cls}" data-item="${k}"><div class="qn">${n}</div><div class="qbody">${body}${fbHtml(si,ii,sec,it)}</div></div>`;
 }
 
 function bindExercise(){
@@ -2775,16 +2779,16 @@ function bindExercise(){
   main.querySelectorAll("button[data-k]").forEach(b=>b.onclick=()=>{
     if(cur.checked) return;
     const k=b.dataset.k; let v=b.dataset.v; v = v==="true"?true: v==="false"?false: Number(v);
-    cur.answers[k]=v; saveDraft();
+    cur.answers[k]=v; saveDraft(); updateCheckState();
     b.parentElement.querySelectorAll(`button[data-k="${k}"]`).forEach(x=>x.classList.remove("sel"));
     // for mc the buttons are siblings in .mcopts; for circle in .qtext
     document.querySelectorAll(`button[data-k="${k}"]`).forEach(x=>x.classList.toggle("sel", x===b));
   });
   main.querySelectorAll("select[data-k]").forEach(s=>s.onchange=()=>{
-    cur.answers[s.dataset.k] = s.value===""? undefined : Number(s.value); saveDraft();
+    cur.answers[s.dataset.k] = s.value===""? undefined : Number(s.value); saveDraft(); updateCheckState();
   });
-  main.querySelectorAll("input[data-k]").forEach(i=>i.oninput=()=>{ cur.answers[i.dataset.k]=i.value; saveDraft(); });
-  const ck=$("#check"); if(ck) ck.onclick=tryCheck;
+  main.querySelectorAll("input[data-k]").forEach(i=>i.oninput=()=>{ cur.answers[i.dataset.k]=i.value; saveDraft(); updateCheckState(); });
+  const ck=$("#check"); if(ck){ ck.onclick=tryCheck; ck.insertAdjacentHTML("afterend",'<div class="checkhint" id="checkhint"></div>'); updateCheckState(); }
   $("#back").onclick=()=>{
     saveDraft(); showOverview();
   };
@@ -2808,14 +2812,34 @@ function bindExercise(){
   rd.addEventListener("click",e=>{ if(!markOn) return; const w=e.target.closest(".w"); if(w) w.classList.toggle("hl"); });
 }
 
+function isEmptyAns(a){ return a===undefined||a===null||(typeof a==="string"&&!a.trim()); }
+function emptyKeys(){
+  const out=[]; cur.ex.sections.forEach((sec,si)=>sec.items.forEach((it,ii)=>{ if(isEmptyAns(cur.answers[key(si,ii)])) out.push(key(si,ii)); }));
+  return out;
+}
+function updateCheckState(){
+  const ck=$("#check"); if(!ck||!cur||cur.checked) return;
+  const miss=emptyKeys();
+  document.querySelectorAll(".item.missing").forEach(el=>{ if(!miss.includes(el.dataset.item)) el.classList.remove("missing"); });
+  ck.classList.toggle("locked",miss.length>0);
+  const h=$("#checkhint");
+  if(h) h.textContent = miss.length ? `Noch ${miss.length} ${miss.length===1?"Aufgabe":"Aufgaben"} offen. Auswerten geht erst, wenn alles ausgefüllt ist.` : "Alles ausgefüllt – du kannst jetzt auswerten.";
+}
 function tryCheck(){
-  const ex=cur.ex; let empty=0;
-  ex.sections.forEach((sec,si)=>sec.items.forEach((it,ii)=>{
-    const a=cur.answers[key(si,ii)]; if(a===undefined||a===null||(typeof a==="string"&&!a.trim())) empty++;
-  }));
-  if(empty>0){
-    confirmBox("Noch nicht fertig?", `Du hast ${empty} ${empty===1?"Aufgabe":"Aufgaben"} noch nicht beantwortet. Willst du trotzdem auswerten?`, "Ja, auswerten", doCheck, "Weiter arbeiten");
+  const miss=emptyKeys();
+  if(miss.length>0){
+    miss.forEach(k=>{ const el=document.querySelector(`.item[data-item="${k}"]`); if(el) el.classList.add("missing"); });
+    infoBox("Noch nicht fertig!", `Du hast ${miss.length} ${miss.length===1?"Aufgabe":"Aufgaben"} noch nicht beantwortet. Die Auswertung ist erst möglich, wenn alle Aufgaben ausgefüllt sind. Die offenen Aufgaben sind jetzt gelb markiert.`, ()=>{
+      const el=document.querySelector(`.item[data-item="${miss[0]}"]`);
+      if(el){ window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-100,behavior:"smooth"}); const f=el.querySelector("input,select,button"); if(f) setTimeout(()=>f.focus({preventScroll:true}),400); }
+    });
   } else doCheck();
+}
+function infoBox(title,text,onOk){
+  const o=document.createElement("div"); o.className="overlay";
+  o.innerHTML=`<div class="dialog"><h3>${esc(title)}</h3><p>${esc(text)}</p><div class="row"><button class="btn" id="dyes">Weiter arbeiten</button></div></div>`;
+  document.body.appendChild(o);
+  o.querySelector("#dyes").onclick=()=>{o.remove(); if(onOk) onOk();};
 }
 function evaluate(when){
   const ex=cur.ex; let pts=0,total=0;
